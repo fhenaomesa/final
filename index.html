@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docente Innovador - Transforma tu Educación con IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#1E3A8A',
+                        brandOrange: '#F97316',
+                        brandDark: '#0F172A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .orange-gradient {
+            background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+        }
+        .blue-gradient {
+            background: linear-gradient(135deg, #1E3A8A 0%, #1E40AF 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .archivo{
+            text-align: center;
+            background-color: #8ca5f6;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-2">
+                        <div class="w-10 h-10 orange-gradient rounded-lg flex items-center justify-center text-white text-xl font-bold">
+                            DI
+                        </div>
+                        <span class="text-2xl font-extrabold text-brandBlue tracking-tight">Docente <span class="text-brandOrange">Innovador</span></span>
+                    </div>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-brandBlue font-semibold hover:text-brandOrange transition">Inicio</a>
+                    <a href="#nosotros" class="text-brandBlue font-semibold hover:text-brandOrange transition"> Sobre Nosotros</a>
+                    <a href="#servicios" class="text-brandBlue font-semibold hover:text-brandOrange transition">Servicios</a>
+                    <a href="#contacto" class="bg-brandBlue text-white px-6 py-2 rounded-full font-bold hover:bg-brandOrange transition duration-300">Contacto</a>
+                </div>
+                <!-- Mobile Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-brandBlue focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="block px-3 py-2 text-brandBlue font-semibold">Inicio</a>
+            <a href="#nosotros" class="block px-3 py-2 text-brandBlue font-semibold">Nosotros</a>
+            <a href="#servicios" class="block px-3 py-2 text-brandBlue font-semibold">Servicios</a>
+            <a href="#contacto" class="block px-3 py-2 text-brandOrange font-bold">Contacto</a>
+        </div>
+    </nav>
+
+    <header id="inicio" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-brandDark text-white">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=1920" alt="Background" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="inline-block px-4 py-1 rounded-full bg-brandOrange/20 text-brandOrange font-bold text-sm mb-6 border border-brandOrange/30">
+                        EDUCACIÓN DEL FUTURO
+                    </span>
+                    <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-6">
+                        Lidera la Revolución de la <span class="text-brandOrange">Inteligencia Artificial</span>
+                    </h1>
+                    <p class="text-xl text-slate-300 mb-10 max-w-lg">
+                        Empoderamos a educadores con herramientas de IA para transformar el aula y optimizar el aprendizaje de sus alumnos.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#servicios" class="px-8 py-4 orange-gradient text-white rounded-xl font-bold text-lg text-center shadow-lg shadow-brandOrange/20 hover:scale-105 transition transform">Ver Cursos de IA</a>
+                        <a href="#nosotros" class="px-8 py-4 border-2 border-white/30 text-white rounded-xl font-bold text-lg text-center hover:bg-white hover:text-brandBlue transition">Saber más</a>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="relative">
+                        <div class="absolute -top-10 -left-10 w-32 h-32 bg-brandOrange rounded-full filter blur-3xl opacity-30"></div>
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800" alt="Profesor innovador" class="rounded-3xl shadow-2xl border-4 border-white/10 relative z-10">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="nosotros" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brandOrange font-bold text-lg tracking-widest uppercase mb-2">Nosotros</h2>
+                <h3 class="text-4xl font-bold text-brandBlue">Nuestra Misión Educativa</h3>
+                <div class="w-20 h-1.5 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-16 h-16 bg-brandBlue/10 text-brandBlue rounded-full flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Innovación Constante</h4>
+                    <p class="text-slate-600 leading-relaxed">Investigamos las últimas tendencias en tecnología educativa para que siempre estés un paso adelante.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-16 h-16 bg-brandOrange/10 text-brandOrange rounded-full flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Comunidad Docente</h4>
+                    <p class="text-slate-600 leading-relaxed">Formamos parte de una red global de profesores que comparten sus experiencias y éxitos.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-16 h-16 bg-brandBlue/10 text-brandBlue rounded-full flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Certificación</h4>
+                    <p class="text-slate-600 leading-relaxed">Nuestros programas están diseñados bajo estándares internacionales de pedagogía moderna.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-brandOrange font-bold text-lg tracking-widest uppercase mb-2">Servicios</h2>
+                    <h3 class="text-4xl font-bold text-brandBlue">Cursos de Inteligencia Artificial</h3>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <p class="text-slate-500 max-w-sm">Programas prácticos diseñados para docentes de todos los niveles educativos.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm card-hover transition duration-300 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" alt="IA básica" class="w-full h-48 object-cover">
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="px-3 py-1 bg-brandBlue/10 text-brandBlue text-xs font-bold rounded-full uppercase">Básico</span>
+                            <span class="text-brandOrange font-bold">$49.00</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-brandBlue">Fundamentos de IA para el Aula</h4>
+                        <p class="text-slate-600 text-sm mb-6">Aprende a usar ChatGPT y otras herramientas para generar contenido educativo en segundos.</p>
+                        <a href="https://wa.me/3148882075?text=Hola,%20me%20gustaría%20información%20sobre%20Fundamentos%20de%20IA" class="flex items-center justify-center gap-2 w-full py-3 bg-green-500 text-white rounded-xl font-bold hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp"></i> Inscribirse ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm card-hover transition duration-300 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=800" alt="IA avanzada" class="w-full h-48 object-cover">
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="px-3 py-1 bg-brandOrange/10 text-brandOrange text-xs font-bold rounded-full uppercase">Intermedio</span>
+                            <span class="text-brandOrange font-bold">$79.00</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-brandBlue">Prompt Engineering Docente</h4>
+                        <p class="text-slate-600 text-sm mb-6">Domina el arte de comunicarte con la IA para obtener materiales personalizados y precisos.</p>
+                        <a href="https://wa.me/1234567890?text=Hola,%20me%20gustaría%20información%20sobre%20Prompt%20Engineering" class="flex items-center justify-center gap-2 w-full py-3 bg-green-500 text-white rounded-xl font-bold hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp"></i> Inscribirse ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm card-hover transition duration-300 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=800" alt="IA evaluación" class="w-full h-48 object-cover">
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="px-3 py-1 bg-brandBlue/10 text-brandBlue text-xs font-bold rounded-full uppercase">Avanzado</span>
+                            <span class="text-brandOrange font-bold">$99.00</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-brandBlue">IA para Evaluación Automatizada</h4>
+                        <p class="text-slate-600 text-sm mb-6">Sistemas inteligentes para calificar y dar feedback personalizado de forma masiva y justa.</p>
+                        <a href="https://wa.me/1234567890?text=Hola,%20me%20gustaría%20información%20sobre%20Evaluación%20Automatizada" class="flex items-center justify-center gap-2 w-full py-3 bg-green-500 text-white rounded-xl font-bold hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp"></i> Inscribirse ahora
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 bg-brandBlue relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brandOrange rounded-full filter blur-[100px] opacity-10 translate-x-1/2 -translate-y-1/2"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="text-white">
+                    <h2 class="text-brandOrange font-bold text-lg tracking-widest uppercase mb-2">Hablemos</h2>
+                    <h3 class="text-4xl lg:text-5xl font-bold mb-6 italic">¿Listo para innovar?</h3>
+                    <p class="text-xl text-slate-300 mb-8 leading-relaxed">
+                        Completa el formulario y nuestro equipo académico se pondrá en contacto contigo para asesorarte en tu camino digital.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center text-brandOrange">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <span class="text-lg">+1 234 567 890</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center text-brandOrange">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <span class="text-lg">contacto@docenteinnovador.com</span>
+                        </div>
+                        <div class="pt-4">
+                            <p class="text-sm font-bold uppercase tracking-widest text-brandOrange mb-4">Síguenos en redes</p>
+                            <div class="flex gap-4">
+                                <a href="https://facebook.com" target="_blank" class="w-12 h-12 bg-white/10 hover:bg-brandOrange hover:text-white transition-all duration-300 rounded-full flex items-center justify-center text-2xl">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" class="w-12 h-12 bg-white/10 hover:bg-brandOrange hover:text-white transition-all duration-300 rounded-full flex items-center justify-center text-2xl">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://youtube.com" target="_blank" class="w-12 h-12 bg-white/10 hover:bg-brandOrange hover:text-white transition-all duration-300 rounded-full flex items-center justify-center text-2xl">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 shadow-2xl">
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Nombre Completo</label>
+                            <input type="text" name="nombre" required placeholder="Ej. Juan Pérez" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandOrange transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Correo Electrónico</label>
+                            <input type="email" name="correo" required placeholder="juan@ejemplo.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandOrange transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Asunto</label>
+                            <input type="text" name="asunto" required placeholder="Interés en Cursos IA" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandOrange transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Mensaje</label>
+                            <textarea name="mensaje" required rows="4" placeholder="¿Cómo podemos ayudarte?" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandOrange transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 orange-gradient text-white font-extrabold rounded-xl text-lg hover:shadow-xl transition transform active:scale-95">
+                            Enviar Mensaje <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                    <!-- Custom Success Message Box -->
+                    <div id="success-msg" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-xl flex items-center gap-3">
+                        <i class="fas fa-check-circle text-2xl"></i>
+                        <p class="font-bold">¡Mensaje enviado con éxito! Te contactaremos pronto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-white archivo">
+        <center>
+        <div>
+            <iframe src="archivos/trabajofinal.pdf" frameborder="0" width="800px" height="600px"></iframe>
+        </div>
+        </center>
+    </section>
+
+    <footer class="bg-brandDark text-slate-400 py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 orange-gradient rounded flex items-center justify-center text-white font-bold text-sm">DI</div>
+                    <span class="text-xl font-bold text-white tracking-tight">Docente <span class="text-brandOrange">Innovador</span></span>
+                </div>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-brandOrange transition text-xl"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-brandOrange transition text-xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-brandOrange transition text-xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-brandOrange transition text-xl"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p class="text-sm">© 2024 Docente Innovador. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para el menú móvil
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú móvil al hacer clic en un enlace
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Simulación de envío de formulario
+        const contactForm = document.getElementById('contactForm');
+        const successMsg = document.getElementById('success-msg');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Simular carga
+            const btn = contactForm.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+
+            setTimeout(() => {
+                contactForm.reset();
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+                successMsg.classList.remove('hidden');
+                
+                // Ocultar mensaje después de 5 segundos
+                setTimeout(() => {
+                    successMsg.classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        });
+
+        // Efecto de scroll para el navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
